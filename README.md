@@ -29,3 +29,8 @@ Live projects and demos: **https://alizain.indevs.in**
 - [mini-language-interpreter](https://github.com/A322-sketch/mini-language-interpreter) — lexer, parser and tree-walking interpreter with closures
 - [knowledge-graph-explorer](https://github.com/A322-sketch/knowledge-graph-explorer) — Markdown notes as an interactive knowledge graph with TF-IDF search
 - [quant-backtest-engine](https://github.com/A322-sketch/quant-backtest-engine) — backtesting engine with indicators, strategies and risk metrics
+- [path-tracer-js](https://github.com/A322-sketch/path-tracer-js) — physically-based path tracer with BVH, glass and metal materials
+- [neural-network-from-scratch](https://github.com/A322-sketch/neural-network-from-scratch) — backpropagation and Adam, gradients proven by gradient checking
+- [raft-consensus-simulator](https://github.com/A322-sketch/raft-consensus-simulator) — leader election, log replication and partition survival
+- [regex-engine-from-scratch](https://github.com/A322-sketch/regex-engine-from-scratch) — Thompson NFA regex engine, linear time, no catastrophic backtracking
+- [mini-git-from-scratch](https://github.com/A322-sketch/mini-git-from-scratch) — content-addressable object store, trees, commits, checkout
